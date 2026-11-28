@@ -1,12 +1,12 @@
-# TextPacker
+# MakeAtlas
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · English · [日本語](README.ja.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Русский](README.ru.md)
 
-TextPacker builds PNG texture atlases in Python and provides a multilingual GUI and a command line for batch packing. It runs locally without an account, license activation, or internet access. There is no fixed limit on the number of assets or pages. Capacity depends on available memory and the selected atlas dimensions.
+MakeAtlas builds PNG texture atlases in Python and provides a multilingual GUI and a command line for batch packing. It runs locally without an account, license activation, or internet access. There is no fixed limit on the number of assets or pages. Capacity depends on available memory and the selected atlas dimensions.
 
 Use the Language menu to switch between Simplified Chinese, Traditional Chinese, English, Japanese, Spanish, French, German, and Russian. The GUI starts in Simplified Chinese. Switching languages preserves the current project, packing settings, and preview.
 
-Use `--name` (such as `.\dist\gui.exe --name "My Atlas Tool"` or `python gui.py --name "My Atlas Tool"`) to set the application name in the window title. It defaults to TextPacker.
+Use `--name` (such as `.\dist\gui.exe --name "My Atlas Tool"` or `python gui.py --name "My Atlas Tool"`) to set the application name in the window title. It defaults to MakeAtlas.
 
 On Windows, drag image files and folders from File Explorer into the main window. You can drop several items together. Images in folders are read recursively and the preview updates automatically.
 

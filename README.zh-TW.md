@@ -1,4 +1,4 @@
-# TextPacker
+# MakeAtlas
 
 [简体中文](README.md) · 繁體中文 · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Русский](README.ru.md)
 
@@ -8,7 +8,7 @@
 
 在 Windows 上，可以從檔案總管將圖片檔案或資料夾拖到主視窗。支援一次拖入多項，資料夾中的圖片會被遞迴讀取並產生預覽。
 
-用 Python 製作 PNG 紋理圖集，提供多語言圖形介面和批次打包指令。程式在本機執行，無需帳號、授權或聯網，也不設素材數量和頁數上限。可打包的規模取決於機器記憶體和所選圖集尺寸。
+用 MakeAtlas 製作 PNG 紋理圖集，提供多語言圖形介面和批次打包指令。程式在本機執行，無需帳號、授權或聯網，也不設素材數量和頁數上限。可打包的規模取決於機器記憶體和所選圖集尺寸。
 
 ## 啟動
 

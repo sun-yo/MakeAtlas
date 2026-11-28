@@ -1,4 +1,4 @@
-# TextPacker
+# MakeAtlas
 
 简体中文 · [繁體中文](README.zh-TW.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Русский](README.ru.md)
 
@@ -8,7 +8,7 @@
 
 在 Windows 上，可以从资源管理器将图片文件或文件夹拖到主窗口。支持一次拖入多项，文件夹中的图片会被递归读取并生成预览。
 
-用 Python 制作 PNG 纹理图集，提供多语言图形界面和批量打包命令。程序在本地运行，无需账号、授权或联网，也不设素材数量和页数上限。可打包的规模取决于机器内存和所选图集尺寸。
+用 MakeAtlas 制作 PNG 纹理图集，提供多语言图形界面和批量打包命令。程序在本地运行，无需账号、授权或联网，也不设素材数量和页数上限。可打包的规模取决于机器内存和所选图集尺寸。
 
 ## 安装 uv 
 - cd 项目路径 

@@ -1,12 +1,12 @@
-# TextPacker
+# MakeAtlas
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Deutsch](README.de.md) · Français · [Русский](README.ru.md)
 
-TextPacker crée des atlas de textures PNG avec Python. Il propose une interface multilingue et une ligne de commande pour le traitement par lots. Il fonctionne localement, sans compte, activation ni accès à Internet. La mémoire disponible et les dimensions de l’atlas déterminent le nombre de ressources et de pages qu’il peut traiter.
+MakeAtlas crée des atlas de textures PNG avec Python. Il propose une interface multilingue et une ligne de commande pour le traitement par lots. Il fonctionne localement, sans compte, activation ni accès à Internet. La mémoire disponible et les dimensions de l’atlas déterminent le nombre de ressources et de pages qu’il peut traiter.
 
 Le menu **Langue** permet de choisir le chinois simplifié, le chinois traditionnel, l’anglais, le japonais, l’espagnol, le français, l’allemand ou le russe. L’interface démarre en chinois simplifié. Le projet, ses réglages et l’aperçu sont conservés lors du changement.
 
-Utilisez `--name` (par exemple `.\dist\gui.exe --name "Mon outil d’atlas"` ou `python gui.py --name "Mon outil d’atlas"`) pour personnaliser le nom de l’application dans le titre de la fenêtre. Par défaut, ce nom est TextPacker.
+Utilisez `--name` (par exemple `.\dist\gui.exe --name "Mon outil d’atlas"` ou `python gui.py --name "Mon outil d’atlas"`) pour personnaliser le nom de l’application dans le titre de la fenêtre. Par défaut, ce nom est MakeAtlas.
 
 Sous Windows, faites glisser plusieurs images ou dossiers depuis l’Explorateur de fichiers vers la fenêtre principale. Les sous-dossiers sont parcourus et l’aperçu se met à jour automatiquement.
 
