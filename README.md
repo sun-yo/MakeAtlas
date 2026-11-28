@@ -12,14 +12,14 @@
 
 ## 安装 uv 
 - cd 项目路径 
-- >  uv venv
+- uv venv
 
 ## 激活虚拟环境
 - macOS / Linux
--- source .venv/bin/activate
+- source .venv/bin/activate
 
 - Windows（PowerShell）
--- .venv\Scripts\activate
+- .venv\Scripts\activate
 
 ## 启动
 
