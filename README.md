@@ -10,16 +10,17 @@
 
 用 Python 制作 PNG 纹理图集，提供多语言图形界面和批量打包命令。程序在本地运行，无需账号、授权或联网，也不设素材数量和页数上限。可打包的规模取决于机器内存和所选图集尺寸。
 
-安装 uv
-cd 项目路径 
->  uv venv
+## 安装 uv 
 
-激活虚拟环境
-# macOS / Linux
-source .venv/bin/activate
+### cd 项目路径 
+### >  uv venv
 
-# Windows（PowerShell）
-.venv\Scripts\activate
+## 激活虚拟环境
+### macOS / Linux
+### source .venv/bin/activate
+
+### Windows（PowerShell）
+### .venv\Scripts\activate
 
 ## 启动
 
