@@ -10,6 +10,17 @@ Use `--name` (such as `.\dist\gui.exe --name "My Atlas Tool"` or `python gui.py 
 
 On Windows, drag image files and folders from File Explorer into the main window. You can drop several items together. Images in folders are read recursively and the preview updates automatically.
 
+install uv
+cd xxx
+>  uv venv
+
+active venv
+# macOS / Linux
+source .venv/bin/activate
+
+# Windows（PowerShell）
+.venv\Scripts\activate
+
 ## Getting started
 
 Use Python 3.13 or later and install Pillow.
